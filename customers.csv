@@ -1,0 +1,121 @@
+customer_id,company_name,industry,segment,plan,seats,mrr_usd,signup_date,health_score,dau_mau_engagement,avg_hours_saved_per_user_week,renewal_likelihood
+C1000,VertexLabs,Healthcare,SMB (1-200),Team,148,3135.67,2024-11-26,100,0.47,4.1,0.82
+C1001,NorthBank,Financial Services,SMB (1-200),Team,72,1447.22,2025-01-21,62,0.48,4.1,0.9
+C1002,NorthSystems,Financial Services,Mid-Market (201-2000),Business,1342,17694.47,2026-06-08,66,0.7,3.9,0.51
+C1003,VertexLogistics,Technology,Mid-Market (201-2000),Business,686,8840.23,2025-09-05,81,0.59,5.7,0.91
+C1004,AtlasMedia,Manufacturing,SMB (1-200),Team,68,1032.39,2025-08-03,100,0.72,0.6,0.42
+C1005,AnchorTechnologies,Logistics,SMB (1-200),Team,38,816.58,2025-08-11,61,0.62,4.6,0.65
+C1006,SummitSystems,Media & Telecom,SMB (1-200),Team,114,1945.59,2024-09-28,81,0.73,6.1,0.91
+C1007,SilverHealth,Professional Services,Mid-Market (201-2000),Business,988,15193.58,2026-03-23,100,0.46,2.6,0.92
+C1008,CedarBank,Media & Telecom,Mid-Market (201-2000),Business,516,8574.29,2025-12-04,55,0.62,3.6,0.72
+C1009,SummitLabs,Technology,SMB (1-200),Team,114,2307.63,2026-03-02,60,0.59,3.1,0.77
+C1010,BrightBank,Media & Telecom,SMB (1-200),Team,125,2126.36,2026-01-16,72,0.44,2.9,0.99
+C1011,AnchorCapital,Logistics,Mid-Market (201-2000),Business,1062,17968.82,2024-10-06,71,0.39,3.7,0.8
+C1012,MeridianRetail Co,Financial Services,SMB (1-200),Team,8,172.88,2024-09-12,89,0.72,6.0,0.99
+C1013,BlueTechnologies,Retail & E-commerce,Mid-Market (201-2000),Business,1491,17460.91,2026-06-06,81,0.57,6.5,0.86
+C1014,BluePartners,Media & Telecom,SMB (1-200),Team,60,1145.8,2025-04-18,53,0.47,3.7,0.91
+C1015,VertexPartners,Retail & E-commerce,SMB (1-200),Team,171,2560.79,2026-01-24,85,0.61,6.6,0.99
+C1016,AtlasGroup,Media & Telecom,Enterprise (2000+),Enterprise,5347,55771.79,2026-02-22,70,0.79,4.1,0.88
+C1017,CrescentTechnologies,Logistics,SMB (1-200),Team,120,1691.81,2025-12-14,96,0.28,6.4,0.74
+C1018,RiverBank,Retail & E-commerce,SMB (1-200),Team,26,535.68,2026-02-20,69,0.4,4.0,0.85
+C1019,SummitLabs,Financial Services,SMB (1-200),Team,95,1554.47,2025-07-27,69,0.48,4.3,0.86
+C1020,CrescentGroup,Healthcare,SMB (1-200),Team,193,3384.93,2024-08-05,86,0.84,4.6,0.7
+C1021,SummitSystems,Technology,SMB (1-200),Team,96,1575.88,2025-05-20,89,0.66,8.2,0.83
+C1022,NorthPartners,Retail & E-commerce,SMB (1-200),Team,106,2146.54,2025-02-13,84,0.74,5.2,0.77
+C1023,AtlasMedia,Manufacturing,SMB (1-200),Team,184,2738.79,2025-07-25,54,0.45,3.2,0.97
+C1024,AtlasLogistics,Retail & E-commerce,SMB (1-200),Team,83,1745.79,2026-06-28,86,0.45,5.4,0.86
+C1025,MeridianRetail Co,Technology,Mid-Market (201-2000),Business,1994,25330.68,2026-05-09,64,0.69,3.6,0.83
+C1026,UnionRetail Co,Healthcare,Mid-Market (201-2000),Business,1600,18621.63,2025-12-30,81,0.63,3.5,0.85
+C1027,UnionTechnologies,Professional Services,SMB (1-200),Team,168,3694.8,2026-01-17,58,0.7,5.3,0.89
+C1028,RiverHealth,Financial Services,SMB (1-200),Team,12,230.41,2024-11-22,84,0.59,4.1,0.93
+C1029,CrescentPartners,Technology,SMB (1-200),Team,135,1987.68,2024-11-20,67,0.66,4.5,0.74
+C1030,MeridianPartners,Logistics,Mid-Market (201-2000),Business,1425,15922.95,2024-11-12,60,0.64,4.1,0.74
+C1031,BlueTechnologies,Financial Services,Mid-Market (201-2000),Business,1814,22575.17,2025-04-14,88,0.74,4.5,0.99
+C1032,CrescentMedia,Retail & E-commerce,SMB (1-200),Team,95,1920.34,2025-06-10,81,0.74,4.7,0.81
+C1033,SummitGroup,Technology,SMB (1-200),Team,35,545.5,2025-04-06,69,0.38,1.6,0.69
+C1034,PioneerRetail Co,Financial Services,SMB (1-200),Team,10,192.5,2025-09-24,98,0.28,5.0,0.91
+C1035,AnchorSystems,Retail & E-commerce,SMB (1-200),Team,182,2600.65,2025-03-22,72,0.77,2.8,0.92
+C1036,CedarSystems,Manufacturing,Mid-Market (201-2000),Business,209,2363.78,2024-12-24,78,0.8,2.2,0.68
+C1037,RiverHealth,Technology,SMB (1-200),Team,9,169.63,2025-01-16,82,0.47,4.0,0.89
+C1038,HarborLogistics,Financial Services,SMB (1-200),Team,196,3118.05,2025-05-01,69,0.34,4.2,0.95
+C1039,UnionHealth,Technology,SMB (1-200),Team,161,3348.04,2026-05-28,85,0.63,3.2,0.9
+C1040,CedarLogistics,Professional Services,SMB (1-200),Team,55,1122.42,2025-02-11,71,0.76,5.2,0.94
+C1041,MeridianTechnologies,Media & Telecom,SMB (1-200),Team,18,385.6,2025-10-22,72,0.89,2.4,0.69
+C1042,AtlasIndustries,Technology,Mid-Market (201-2000),Business,416,6318.51,2025-01-29,97,0.7,3.6,0.9
+C1043,BlueLabs,Healthcare,SMB (1-200),Team,156,3229.8,2025-06-22,63,0.56,3.3,0.82
+C1044,BrightTechnologies,Healthcare,Enterprise (2000+),Enterprise,5125,41045.67,2024-10-24,44,0.49,4.0,0.8
+C1045,SilverLabs,Healthcare,SMB (1-200),Team,15,224.99,2025-11-11,100,0.62,4.5,0.96
+C1046,PioneerSystems,Technology,Mid-Market (201-2000),Business,1455,22510.49,2024-09-19,100,0.58,2.8,0.99
+C1047,SummitHealth,Financial Services,Enterprise (2000+),Enterprise,5531,56139.98,2024-11-19,72,0.47,5.0,0.99
+C1048,SummitLabs,Manufacturing,Enterprise (2000+),Enterprise,2602,20233.32,2025-11-16,51,0.93,4.2,0.99
+C1049,AtlasHealth,Healthcare,Mid-Market (201-2000),Business,1732,26686.18,2025-08-01,74,0.89,1.6,0.85
+C1050,HarborBank,Healthcare,Mid-Market (201-2000),Business,295,3724.24,2025-06-28,74,0.79,1.6,0.9
+C1051,PioneerTechnologies,Healthcare,Mid-Market (201-2000),Business,547,8346.91,2025-01-12,75,0.48,4.1,0.95
+C1052,CedarBank,Logistics,Mid-Market (201-2000),Business,1140,16722.96,2025-03-09,62,0.75,3.8,0.87
+C1053,HarborSystems,Manufacturing,SMB (1-200),Team,196,2829.46,2024-11-14,86,0.72,4.0,0.88
+C1054,RiverMedia,Retail & E-commerce,SMB (1-200),Team,21,301.11,2025-10-20,85,0.69,4.1,0.96
+C1055,BrightIndustries,Technology,SMB (1-200),Team,126,2655.22,2025-07-17,57,0.81,4.4,0.85
+C1056,AnchorCapital,Media & Telecom,Mid-Market (201-2000),Business,1026,12351.78,2025-09-07,88,0.72,5.3,0.77
+C1057,MeridianLabs,Logistics,SMB (1-200),Team,144,2121.66,2024-10-04,100,0.73,2.7,0.81
+C1058,NorthIndustries,Financial Services,SMB (1-200),Team,155,3385.23,2025-12-04,80,0.72,2.6,0.94
+C1059,CrescentLogistics,Logistics,Mid-Market (201-2000),Business,530,7288.22,2025-05-20,73,0.67,2.7,0.86
+C1060,NorthHealth,Professional Services,SMB (1-200),Team,112,2138.22,2026-04-14,76,0.35,4.5,0.9
+C1061,CrescentGroup,Financial Services,SMB (1-200),Team,158,2935.53,2024-11-15,87,0.63,5.7,0.94
+C1062,NorthIndustries,Media & Telecom,SMB (1-200),Team,93,2005.84,2025-10-10,54,0.54,3.5,0.82
+C1063,HarborSystems,Financial Services,SMB (1-200),Team,35,574.38,2025-11-09,80,0.43,0.8,0.95
+C1064,BlueHealth,Financial Services,SMB (1-200),Team,88,1724.64,2025-05-23,73,0.87,1.9,0.91
+C1065,BlueCapital,Financial Services,SMB (1-200),Team,118,2264.88,2025-07-21,100,0.88,3.0,0.71
+C1066,BrightIndustries,Retail & E-commerce,SMB (1-200),Team,92,1397.25,2024-11-17,76,0.82,3.4,0.99
+C1067,BrightIndustries,Manufacturing,SMB (1-200),Team,188,3396.56,2025-06-28,100,0.66,3.6,0.8
+C1068,BlueIndustries,Retail & E-commerce,SMB (1-200),Team,140,2491.07,2025-07-08,63,0.82,4.2,0.66
+C1069,CrescentCapital,Financial Services,Mid-Market (201-2000),Business,927,10860.09,2026-04-24,86,0.62,3.7,0.73
+C1070,RiverGroup,Technology,SMB (1-200),Team,194,3147.57,2026-06-22,82,0.65,5.5,0.74
+C1071,RiverHealth,Media & Telecom,Enterprise (2000+),Enterprise,2938,25042.11,2025-09-30,66,0.46,3.2,0.87
+C1072,RiverLogistics,Logistics,Enterprise (2000+),Enterprise,6302,63366.22,2024-08-03,80,0.68,3.0,0.83
+C1073,AtlasHealth,Media & Telecom,SMB (1-200),Team,90,1716.93,2024-09-29,95,0.63,4.7,0.82
+C1074,SummitGroup,Financial Services,SMB (1-200),Team,194,3350.43,2025-04-20,73,0.42,2.1,0.93
+C1075,AtlasLogistics,Media & Telecom,SMB (1-200),Team,87,1369.47,2025-04-19,54,0.61,4.6,0.9
+C1076,CedarIndustries,Professional Services,Mid-Market (201-2000),Business,1908,24617.48,2025-10-04,78,0.61,4.2,0.9
+C1077,NorthRetail Co,Manufacturing,Mid-Market (201-2000),Business,1258,14110.18,2026-03-04,65,0.89,3.9,0.91
+C1078,VertexRetail Co,Technology,Mid-Market (201-2000),Business,737,10203.61,2026-07-01,73,0.75,6.2,0.93
+C1079,BrightMedia,Logistics,SMB (1-200),Team,88,1390.82,2025-11-11,77,0.62,3.3,0.61
+C1080,AnchorBank,Retail & E-commerce,Mid-Market (201-2000),Business,371,5340.41,2025-11-26,54,0.66,6.8,0.82
+C1081,VertexPartners,Financial Services,SMB (1-200),Team,117,2295.07,2026-02-22,55,0.63,3.8,0.6
+C1082,RiverMedia,Technology,Mid-Market (201-2000),Business,1184,17658.88,2026-01-06,85,0.59,2.4,0.86
+C1083,AnchorPartners,Retail & E-commerce,SMB (1-200),Team,132,2181.92,2026-06-20,71,0.46,4.2,0.86
+C1084,BrightSystems,Financial Services,Mid-Market (201-2000),Business,643,9191.6,2025-05-05,42,0.6,2.7,0.99
+C1085,SilverTechnologies,Healthcare,Mid-Market (201-2000),Business,1617,21972.62,2024-09-22,89,0.51,3.1,0.99
+C1086,UnionSystems,Retail & E-commerce,SMB (1-200),Team,109,1840.49,2025-03-07,82,0.43,4.6,0.88
+C1087,SilverMedia,Logistics,Mid-Market (201-2000),Business,1326,18665.35,2025-08-26,68,0.7,4.8,0.8
+C1088,CrescentGroup,Financial Services,SMB (1-200),Team,163,3437.87,2025-09-14,60,0.68,3.3,0.92
+C1089,AtlasBank,Manufacturing,Mid-Market (201-2000),Business,1526,25219.2,2025-12-03,90,0.35,5.4,0.8
+C1090,VertexPartners,Logistics,SMB (1-200),Team,171,3105.74,2026-03-29,83,0.6,5.6,0.86
+C1091,RiverBank,Media & Telecom,Enterprise (2000+),Enterprise,5525,60771.42,2025-05-12,100,0.77,6.0,0.98
+C1092,CedarIndustries,Logistics,SMB (1-200),Team,55,1138.45,2025-06-03,84,0.78,4.8,0.79
+C1093,AnchorLogistics,Technology,Enterprise (2000+),Enterprise,4201,39786.45,2026-07-02,83,0.77,5.9,0.96
+C1094,BrightSystems,Media & Telecom,Mid-Market (201-2000),Business,274,3132.47,2025-09-18,76,0.63,1.7,0.94
+C1095,SilverGroup,Logistics,Mid-Market (201-2000),Business,408,6549.2,2025-12-23,89,0.49,3.7,0.75
+C1096,SummitLogistics,Healthcare,Mid-Market (201-2000),Business,1679,21295.88,2026-03-09,87,0.46,3.0,0.98
+C1097,HarborRetail Co,Retail & E-commerce,Mid-Market (201-2000),Business,300,3901.43,2025-02-27,96,0.67,4.3,0.94
+C1098,CedarRetail Co,Manufacturing,Enterprise (2000+),Enterprise,5412,46377.95,2025-07-02,71,0.68,3.4,0.87
+C1099,UnionGroup,Retail & E-commerce,SMB (1-200),Team,41,817.6,2025-04-17,72,0.81,3.9,0.77
+C1100,RiverRetail Co,Healthcare,Mid-Market (201-2000),Business,1825,29132.55,2025-02-19,71,0.78,6.5,0.76
+C1101,SummitTechnologies,Logistics,SMB (1-200),Team,10,208.52,2024-08-14,89,0.6,3.9,0.8
+C1102,PioneerLabs,Logistics,Mid-Market (201-2000),Business,947,11289.83,2024-12-19,99,0.43,4.6,0.93
+C1103,UnionTechnologies,Retail & E-commerce,SMB (1-200),Team,79,1485.73,2025-04-26,72,0.57,3.8,0.75
+C1104,UnionSystems,Media & Telecom,Mid-Market (201-2000),Business,1403,18504.89,2024-10-26,72,0.65,4.2,0.91
+C1105,BluePartners,Retail & E-commerce,Mid-Market (201-2000),Business,415,6951.49,2025-08-05,82,0.59,4.1,0.71
+C1106,RiverLabs,Media & Telecom,SMB (1-200),Team,22,443.89,2024-08-12,75,0.53,4.7,0.84
+C1107,SummitSystems,Manufacturing,SMB (1-200),Team,199,3281.05,2025-01-17,91,0.66,5.6,0.87
+C1108,RiverTechnologies,Retail & E-commerce,Mid-Market (201-2000),Business,1587,24173.88,2025-04-05,46,0.54,6.2,0.99
+C1109,PioneerRetail Co,Technology,Mid-Market (201-2000),Business,1437,19150.97,2024-10-09,66,0.53,4.5,0.69
+C1110,RiverLabs,Professional Services,SMB (1-200),Team,185,2605.88,2025-07-09,67,0.67,4.9,0.99
+C1111,BluePartners,Healthcare,Mid-Market (201-2000),Business,1353,16580.13,2025-02-14,46,0.56,2.6,0.88
+C1112,HarborLabs,Technology,Enterprise (2000+),Enterprise,7295,57037.83,2025-12-19,65,0.66,4.0,0.91
+C1113,NorthRetail Co,Technology,SMB (1-200),Team,108,1655.34,2024-08-27,65,0.66,5.3,0.87
+C1114,CedarGroup,Logistics,SMB (1-200),Team,88,1928.35,2025-04-24,75,0.45,5.2,0.91
+C1115,NorthPartners,Financial Services,SMB (1-200),Team,168,3099.22,2025-01-02,94,0.55,4.4,0.84
+C1116,BlueLogistics,Media & Telecom,Mid-Market (201-2000),Business,560,9487.48,2025-08-17,75,0.84,5.3,0.99
+C1117,AtlasMedia,Media & Telecom,SMB (1-200),Team,169,2557.44,2024-11-03,64,0.45,4.7,0.81
+C1118,SilverCapital,Financial Services,Mid-Market (201-2000),Business,1105,14757.76,2026-05-16,77,0.3,5.7,0.99
+C1119,AnchorBank,Manufacturing,Mid-Market (201-2000),Business,1006,11549.18,2026-04-18,93,0.34,4.5,0.78
